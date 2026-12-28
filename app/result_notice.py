@@ -37,31 +37,42 @@ def show(page=""):
 
 
 def show_hr():
-    """HR: write and send a result at the bottom."""
+    """HR: the score fills in from this recruiter's interview and picks the result."""
     user = ui.current_user()
     if not user or str(user["role"]).lower() == "candidate":
         return
-    people = {}
-    for row in _run("SELECT * FROM users WHERE lower(role)='candidate' ORDER BY email"):
-        data = dict(row)
-        name = data.get("name") or data.get("full_name")
-        people[data["email"]] = name or data["email"].split("@")[0].replace(".", " ").title()
+    from src.interview import store
+    emails = [r["email"] for r in _run("SELECT email FROM users WHERE lower(role)='candidate' ORDER BY email")]
     st.divider()
     st.subheader("Send interview result")
-    email = st.selectbox("Candidate", list(people), index=None, key="rn_email")
-    result = st.selectbox("Result", list(MESSAGES), index=None, key="rn_result")
+    email = st.selectbox("Candidate", emails, index=None, key="rn_email")
     company = st.text_input("Company name", "Our Company", key="rn_company")
-    if not (email and result):
-        st.caption("Choose a candidate and a result to create the message.")
+    if not email:
+        st.caption("Choose a candidate.")
         return
-    draft = (f"Dear {people[email]},\n\nThis is from {company}. Thank you for completing the interview.\n\n"
+    ids = {r["id"] for r in _run("SELECT id FROM candidates WHERE lower(email)=lower(?) OR user_id IN "
+                                 "(SELECT id FROM users WHERE lower(email)=lower(?))", (email, email))}
+    mine = [i for i in store.list_interviews_for(user["id"]) if i["candidate_id"] in ids]
+    found = float(mine[0]["overall"]) if mine else None
+    if found is None:
+        st.caption("No completed interview from you for this candidate. Type a score to continue.")
+    score = st.number_input("Interview score (out of 10)", 0.0, 10.0, value=found, step=0.1,
+                            key=f"rn_score_{email}")
+    if score is None:
+        return
+    auto = ("Selected" if score >= 8.5 else "Shortlisted" if score >= 7
+            else "Under review" if score >= 5 else "Not selected")
+    result = st.selectbox("Result (chosen from the score, you can change it)", list(MESSAGES),
+                          index=list(MESSAGES).index(auto), key=f"rn_result_{email}_{score}")
+    row = _run("SELECT name FROM users WHERE lower(email)=lower(?)", (email,))
+    draft = (f"Dear {row[0]['name']},\n\nThis is from {company}. Thank you for completing the interview.\n\n"
              f"{MESSAGES[result]}\n\nRegards,\nRecruitment Team, {company}")
     message = st.text_area("Message (you can edit it)", draft, height=260,
                            key=f"rn_{email}_{result}_{company}")
     left, right = st.columns(2)
     if left.button("Send to candidate", type="primary", key="rn_send"):
         _run("INSERT OR REPLACE INTO result_notices VALUES(?,?,?)", (email, result, message))
-        st.success(f"Sent to {email}. It now shows in the candidate's account.")
+        st.success(f"Sent to {email}.")
     right.link_button("Open as email in Gmail",
                       "https://mail.google.com/mail/?view=cm&fs=1"
                       f"&to={quote(email)}&su={quote('Your interview result')}&body={quote(message)}")
