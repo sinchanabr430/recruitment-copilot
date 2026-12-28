@@ -146,7 +146,7 @@ with tab_sim:
             else:
                 rep = build_report(sim)
                 if not st.session_state.get("sim_saved"):
-                    store.save_session(sim)
+                    store.save_session(sim); store.mark_owner(sim.session_id, user["id"])
                     st.session_state["sim_saved"] = True
                 st.success("Interview finished. The result was saved.")
                 m1, m2, m3 = st.columns(3)
@@ -173,7 +173,7 @@ with tab_sim:
 
 # ============================================================== reports (HR view)
 with tab_rep:
-    assigned = store.list_assignments()
+    assigned = store.list_assignments(); assigned = [x for x in assigned if x["recruiter_id"] == user["id"]]
     if assigned:
         st.markdown("##### Assigned interviews")
         st.dataframe(pd.DataFrame([{"Candidate": r["candidate_name"] or "—", "Role": r["job_role"], "Level": r["level"].title(),
@@ -181,7 +181,7 @@ with tab_rep:
                                     "Status": "Completed" if r["status"] == "completed" else "Waiting for candidate",
                                     "Assigned": r["created_at"], "Completed": r["completed_at"] or "—"} for r in assigned]),
                      hide_index=True, width="stretch")
-    rows = store.list_interviews()
+    rows = store.list_interviews_for(user["id"])
     if not rows:
         st.info("No interviews have been completed yet.")
     else:

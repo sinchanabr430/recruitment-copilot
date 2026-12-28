@@ -315,3 +315,25 @@ def list_practice_sessions(candidate_id: int, db_path: Optional[Path] = None) ->
         results.append(item)
 
     return results
+
+
+def _owners(conn):
+    conn.execute("CREATE TABLE IF NOT EXISTS interview_owners (session_id TEXT PRIMARY KEY, recruiter_id INTEGER)")
+
+
+def mark_owner(session_id, recruiter_id):
+    ensure_tables()
+    with _connect(None) as conn:
+        _owners(conn)
+        conn.execute("INSERT OR REPLACE INTO interview_owners VALUES (?,?)", (session_id, recruiter_id))
+
+
+def list_interviews_for(recruiter_id):
+    ensure_tables()
+    with _connect(None) as conn:
+        _owners(conn)
+        mine = {r["session_id"] for r in conn.execute(
+            "SELECT session_id FROM interview_assignments WHERE recruiter_id=? "
+            "UNION SELECT session_id FROM interview_owners WHERE recruiter_id=?",
+            (recruiter_id, recruiter_id))}
+    return [i for i in list_interviews() if i["session_id"] in mine]

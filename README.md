@@ -3,7 +3,7 @@ AI-driven smart hiring platform: resume parsing, job analysis, candidate matchin
 
 ## Run
 ```powershell
-cd "C:\Users\91961\Documents\Sinchu Gowda\recruitment-copilot"
+cd recruitment-copilot
 venv\Scripts\activate
 pip install -r requirements.txt
 python scripts/seed_demo.py          # optional: demo accounts, jobs and resumes (password Demo@12345)
@@ -58,7 +58,7 @@ src/matching/   engine (score + ranking), relations, learning path, reports
 src/models/     CandidateProfile, Job
 src/storage/    SQLite (users, candidates, jobs, applications)
 data/           skills taxonomy, learning resources, sample resumes
-tests/          49 tests
+tests/          automated tests
 ```
 
 ## Extend
@@ -91,3 +91,21 @@ python scripts/ats_sync.py --full      # re-read everything
 ```
 `src/ats/base.py` defines the provider contract; add another ATS by implementing `ATSProvider` and registering it in
 `src/ats/registry.py`. Greenhouse retired Harvest v1/v2 (API key) on 31 Aug 2026, so only v3 OAuth is supported.
+
+
+## Screenshots
+
+### Login
+![Login](screenshots/1-login.png)
+
+### Dashboard
+![Dashboard](screenshots/2-dashboard.png)
+
+### Matching
+![Matching](screenshots/3-matching.png)
+
+### Interview
+![Interview](screenshots/4-interview.png)
+
+### Result
+![Result](screenshots/5-result.png)

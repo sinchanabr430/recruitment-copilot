@@ -63,7 +63,7 @@ st.subheader("Send an interview result to the ATS")
 pick = st.selectbox("Candidate", [r["id"] for r in rows],
                     format_func=lambda i: next(f"{r['candidate_name']} · {r['status']}" for r in rows if r["id"] == i))
 row = next(r for r in rows if r["id"] == pick)
-interviews = [i for i in store.list_interviews() if row["profile_id"] and i["candidate_id"] == row["profile_id"]]
+interviews = [i for i in store.list_interviews_for(user["id"]) if row["profile_id"] and i["candidate_id"] == row["profile_id"]]
 if interviews:
     choice = st.selectbox("Interview", [i["session_id"] for i in interviews],
                           format_func=lambda s: next(f"{i['job_role']} · {i['overall']}/10 · {i['taken_at']}"
