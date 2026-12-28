@@ -1,0 +1,28 @@
+{
+  "name": "Rahul Verma",
+  "email": "rahul.verma92@example.org",
+  "phone": "9123456780",
+  "skills": [
+    "Python",
+    "Java",
+    "Django",
+    "PostgreSQL",
+    "Docker",
+    "AWS",
+    "Jenkins",
+    "Git",
+    "Linux",
+    "REST API",
+    "Communication",
+    "Teamwork",
+    "CI/CD",
+    "JUnit",
+    "Azure",
+    "Kubernetes",
+    "Unit Testing"
+  ],
+  "n_education": 1,
+  "n_experience": 2,
+  "n_projects": 1,
+  "n_certifications": 2
+}

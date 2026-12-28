@@ -1,0 +1,54 @@
+{
+  "_comment": "category -> canonical skill -> aliases. Extend freely. Skills in '_section_only' (and the soft_skills category) are matched only inside the SKILLS section to avoid false positives.",
+  "_section_only": ["C", "R", "Go", "Excel", "Swift", "Oracle", "Express.js", "Agile"],
+  "programming_languages": {
+    "Python": ["python3"], "Java": [], "JavaScript": ["js", "ecmascript"], "TypeScript": [],
+    "C": [], "C++": ["cpp"], "C#": ["csharp"], "R": [], "Go": ["golang"], "Kotlin": [], "Swift": [],
+    "PHP": [], "Ruby": [], "Rust": [], "Scala": [], "MATLAB": [], "SQL": ["t-sql", "pl/sql"],
+    "Bash": ["shell scripting"], "HTML": ["html5"], "CSS": ["css3"], "Dart": []
+  },
+  "ai_ml": {
+    "Machine Learning": ["ml"], "Deep Learning": [], "Natural Language Processing": ["nlp"],
+    "Computer Vision": [], "Generative AI": ["genai", "gen ai"], "Large Language Models": ["llm", "llms"],
+    "Reinforcement Learning": [], "Neural Networks": ["neural network", "ann"],
+    "Convolutional Neural Networks": ["cnn", "cnns", "convolutional neural network"],
+    "Transfer Learning": [], "Image Processing": [], "Image Segmentation": [],
+    "Feature Extraction": [], "Time Series Analysis": ["time series"], "Recommendation Systems": ["recommender systems"],
+    "Prompt Engineering": [], "Retrieval-Augmented Generation": ["rag", "retrieval augmented generation"],
+    "LangChain": [], "Hugging Face": ["huggingface"], "TensorFlow": [], "Keras": [],
+    "PyTorch": [], "scikit-learn": ["sklearn", "scikit learn"], "OpenCV": [], "XGBoost": [],
+    "NLTK": [], "spaCy": [], "YOLO": []
+  },
+  "data": {
+    "Pandas": [], "NumPy": [], "Matplotlib": [], "Seaborn": [], "Plotly": [],
+    "Data Analysis": ["data analytics"], "Data Visualization": ["data visualisation"],
+    "Data Preprocessing": ["data cleaning"], "Statistics": ["statistical analysis"],
+    "Power BI": ["powerbi"], "Tableau": [], "Excel": ["microsoft excel", "ms excel"],
+    "ETL": [], "Apache Spark": ["spark", "pyspark"], "Hadoop": [], "Kafka": ["apache kafka"], "Airflow": ["apache airflow"]
+  },
+  "web": {
+    "React": ["react.js", "reactjs"], "Angular": ["angularjs"], "Vue.js": ["vue", "vuejs"],
+    "Node.js": ["nodejs"], "Express.js": ["expressjs", "express"], "Django": [], "Flask": [],
+    "FastAPI": [], "Streamlit": [], "Spring Boot": ["springboot"],
+    "REST API": ["rest apis", "restful api", "restful apis", "rest"], "GraphQL": [],
+    "Tailwind CSS": ["tailwind"], "Bootstrap": [], "jQuery": []
+  },
+  "databases": {
+    "MySQL": [], "PostgreSQL": ["postgres"], "MongoDB": ["mongo"], "SQLite": [],
+    "Oracle": [], "Redis": [], "Firebase": [], "Elasticsearch": [], "SQL Server": ["mssql"]
+  },
+  "cloud_devops": {
+    "AWS": ["amazon web services"], "Azure": ["microsoft azure"], "GCP": ["google cloud", "google cloud platform"],
+    "Docker": [], "Kubernetes": ["k8s"], "Git": [], "GitHub": [], "GitLab": [],
+    "CI/CD": ["cicd"], "Jenkins": [], "Linux": [], "Terraform": []
+  },
+  "tools": {
+    "Jupyter Notebook": ["jupyter"], "Google Colab": ["colab"], "Postman": [], "JIRA": [],
+    "Figma": [], "Selenium": [], "Pytest": [], "JUnit": [], "Unit Testing": ["unit tests"], "Agile": ["scrum"]
+  },
+  "soft_skills": {
+    "Communication": ["communication skills"], "Teamwork": ["team work", "collaboration"],
+    "Leadership": [], "Problem Solving": [], "Critical Thinking": [],
+    "Time Management": [], "Adaptability": []
+  }
+}

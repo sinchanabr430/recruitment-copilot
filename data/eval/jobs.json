@@ -1,0 +1,107 @@
+[
+  {
+    "title": "ML Engineer",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "TensorFlow",
+      "SQL"
+    ],
+    "preferred_skills": [
+      "Docker",
+      "AWS"
+    ],
+    "min_experience_years": 2.0,
+    "education_level": "bachelor"
+  },
+  {
+    "title": "Full Stack Developer",
+    "required_skills": [
+      "JavaScript",
+      "React",
+      "Node.js",
+      "MongoDB"
+    ],
+    "preferred_skills": [
+      "TypeScript",
+      "Docker"
+    ],
+    "min_experience_years": 1.0,
+    "education_level": "bachelor"
+  },
+  {
+    "title": "Data Analyst",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "Pandas",
+      "Data Visualization"
+    ],
+    "preferred_skills": [
+      "Power BI",
+      "Tableau"
+    ],
+    "min_experience_years": 0.0,
+    "education_level": "bachelor"
+  },
+  {
+    "title": "DevOps Engineer",
+    "required_skills": [
+      "Docker",
+      "Kubernetes",
+      "AWS",
+      "Git"
+    ],
+    "preferred_skills": [
+      "Python",
+      "Linux"
+    ],
+    "min_experience_years": 3.0,
+    "education_level": "bachelor"
+  },
+  {
+    "title": "Java Backend Developer",
+    "required_skills": [
+      "Java",
+      "Spring Boot",
+      "MySQL",
+      "Git"
+    ],
+    "preferred_skills": [
+      "Docker",
+      "Jenkins"
+    ],
+    "min_experience_years": 2.0,
+    "education_level": "bachelor"
+  },
+  {
+    "title": "Python Developer",
+    "required_skills": [
+      "Python",
+      "Django",
+      "PostgreSQL",
+      "Git"
+    ],
+    "preferred_skills": [
+      "Docker",
+      "Linux"
+    ],
+    "min_experience_years": 1.0,
+    "education_level": "bachelor"
+  },
+  {
+    "title": "NLP Engineer",
+    "required_skills": [
+      "Python",
+      "Natural Language Processing",
+      "Deep Learning",
+      "PyTorch"
+    ],
+    "preferred_skills": [
+      "Docker",
+      "AWS"
+    ],
+    "min_experience_years": 2.0,
+    "education_level": "bachelor"
+  }
+]

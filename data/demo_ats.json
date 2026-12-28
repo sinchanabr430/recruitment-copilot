@@ -1,0 +1,86 @@
+[
+  {
+    "id": "D-1001",
+    "name": "Kavya Nair",
+    "email": "kavya.nair@example.com",
+    "phone": "+91 98450 11001",
+    "job_role": "Machine Learning Engineer",
+    "status": "Selected",
+    "notes": [
+      "AI interview score 7.0/10 -> On hold",
+      "AI interview score 8.5/10 -> Selected"
+    ]
+  },
+  {
+    "id": "D-1002",
+    "name": "Arjun Mehta",
+    "email": "arjun.mehta@example.com",
+    "phone": "+91 99001 22002",
+    "job_role": "Full Stack Developer",
+    "status": "Shortlisted",
+    "notes": []
+  },
+  {
+    "id": "D-1003",
+    "name": "Sneha Patil",
+    "email": "sneha.patil@example.com",
+    "phone": "+91 97411 33003",
+    "job_role": "Data Analyst",
+    "status": "Interview scheduled",
+    "notes": []
+  },
+  {
+    "id": "D-1004",
+    "name": "Vikram Singh",
+    "email": "vikram.singh@example.com",
+    "phone": "+91 98860 44004",
+    "job_role": "DevOps Engineer",
+    "status": "Interview in progress",
+    "notes": []
+  },
+  {
+    "id": "D-1005",
+    "name": "Rohan Desai",
+    "email": "rohan.desai@example.com",
+    "phone": "+91 90360 55005",
+    "job_role": "Data Scientist",
+    "status": "Applied",
+    "notes": []
+  },
+  {
+    "id": "D-1006",
+    "name": "Meera Iyer",
+    "email": "meera.iyer@example.com",
+    "phone": "+91 98800 66006",
+    "job_role": "Frontend Developer",
+    "status": "Applied",
+    "notes": []
+  },
+  {
+    "id": "D-1007",
+    "name": "Imran Khan",
+    "email": "imran.khan@example.com",
+    "phone": "+91 95350 77007",
+    "job_role": "DevOps Engineer",
+    "status": "Applied",
+    "notes": []
+  },
+  {
+    "id": "D-1008",
+    "name": "Lakshmi Gowda",
+    "email": "lakshmi.gowda@example.com",
+    "phone": "+91 94480 88008",
+    "job_role": "Java Backend Developer",
+    "status": "Applied",
+    "notes": []
+  },
+  {
+    "id": "D-1009",
+    "name": "Deepak Kumar",
+    "email": "deepak.kumar@example.com",
+    "phone": "+91 91080 99009",
+    "job_role": "Data Analyst",
+    "status": "Applied",
+    "notes": []
+  }
+]

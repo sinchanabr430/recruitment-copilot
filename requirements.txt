@@ -1,0 +1,12 @@
+pdfplumber>=0.10
+pypdf>=4.0
+python-docx>=1.1
+streamlit>=1.50
+pandas>=2.0
+requests>=2.31
+pytest>=7.0
+reportlab>=4.0      # only used to generate dummy sample resumes
+# Optional (better name detection):
+# spacy>=3.7   ->   python -m spacy download en_core_web_sm
+SpeechRecognition>=3.10
+gTTS>=2.5

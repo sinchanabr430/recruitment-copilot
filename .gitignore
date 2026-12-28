@@ -1,0 +1,16 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/hiring.db
+data/profiles/*.json
+data/uploads/
+# Never commit real resumes (personal data). Only dummy samples are allowed.
+data/real_resumes/
+.env
+
+*.db
+*.db-*
+venv311/
+.streamlit/secrets.toml

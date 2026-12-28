@@ -1,0 +1,360 @@
+[
+  {
+    "file": "anjali_patil.pdf",
+    "name": "Anjali Patil",
+    "role": "ML Engineer",
+    "kind": "strong",
+    "suitable_for": [
+      "ML Engineer",
+      "NLP Engineer"
+    ]
+  },
+  {
+    "file": "lavanya_kulkarni.docx",
+    "name": "Lavanya Kulkarni",
+    "role": "ML Engineer",
+    "kind": "strong",
+    "suitable_for": [
+      "ML Engineer",
+      "NLP Engineer"
+    ]
+  },
+  {
+    "file": "swathi_hegde.pdf",
+    "name": "Swathi Hegde",
+    "role": "ML Engineer",
+    "kind": "strong",
+    "suitable_for": [
+      "ML Engineer",
+      "NLP Engineer"
+    ]
+  },
+  {
+    "file": "sanjay_joshi.docx",
+    "name": "Sanjay Joshi",
+    "role": "ML Engineer",
+    "kind": "strong",
+    "suitable_for": [
+      "ML Engineer",
+      "NLP Engineer"
+    ]
+  },
+  {
+    "file": "ritika_shetty.pdf",
+    "name": "Ritika Shetty",
+    "role": "ML Engineer",
+    "kind": "weak",
+    "suitable_for": []
+  },
+  {
+    "file": "manoj_iyer.docx",
+    "name": "Manoj Iyer",
+    "role": "ML Engineer",
+    "kind": "weak",
+    "suitable_for": []
+  },
+  {
+    "file": "pooja_menon.pdf",
+    "name": "Pooja Menon",
+    "role": "Full Stack Developer",
+    "kind": "strong",
+    "suitable_for": [
+      "Full Stack Developer"
+    ]
+  },
+  {
+    "file": "prakash_gowda.docx",
+    "name": "Prakash Gowda",
+    "role": "Full Stack Developer",
+    "kind": "strong",
+    "suitable_for": [
+      "Full Stack Developer"
+    ]
+  },
+  {
+    "file": "naveen_shetty.pdf",
+    "name": "Naveen Shetty",
+    "role": "Full Stack Developer",
+    "kind": "strong",
+    "suitable_for": [
+      "Full Stack Developer"
+    ]
+  },
+  {
+    "file": "ajay_hegde.docx",
+    "name": "Ajay Hegde",
+    "role": "Full Stack Developer",
+    "kind": "strong",
+    "suitable_for": [
+      "Full Stack Developer"
+    ]
+  },
+  {
+    "file": "padma_sharma.pdf",
+    "name": "Padma Sharma",
+    "role": "Full Stack Developer",
+    "kind": "weak",
+    "suitable_for": []
+  },
+  {
+    "file": "naveen_iyer.docx",
+    "name": "Naveen Iyer",
+    "role": "Full Stack Developer",
+    "kind": "weak",
+    "suitable_for": []
+  },
+  {
+    "file": "divya_menon.pdf",
+    "name": "Divya Menon",
+    "role": "Data Analyst",
+    "kind": "strong",
+    "suitable_for": [
+      "Data Analyst"
+    ]
+  },
+  {
+    "file": "swathi_kulkarni.docx",
+    "name": "Swathi Kulkarni",
+    "role": "Data Analyst",
+    "kind": "strong",
+    "suitable_for": [
+      "Data Analyst"
+    ]
+  },
+  {
+    "file": "deepa_reddy.pdf",
+    "name": "Deepa Reddy",
+    "role": "Data Analyst",
+    "kind": "strong",
+    "suitable_for": [
+      "Data Analyst"
+    ]
+  },
+  {
+    "file": "rohit_kulkarni.docx",
+    "name": "Rohit Kulkarni",
+    "role": "Data Analyst",
+    "kind": "strong",
+    "suitable_for": [
+      "Data Analyst"
+    ]
+  },
+  {
+    "file": "naveen_naik.pdf",
+    "name": "Naveen Naik",
+    "role": "Data Analyst",
+    "kind": "weak",
+    "suitable_for": []
+  },
+  {
+    "file": "tanvi_gowda.docx",
+    "name": "Tanvi Gowda",
+    "role": "Data Analyst",
+    "kind": "weak",
+    "suitable_for": []
+  },
+  {
+    "file": "rohit_hegde.pdf",
+    "name": "Rohit Hegde",
+    "role": "DevOps Engineer",
+    "kind": "strong",
+    "suitable_for": [
+      "DevOps Engineer"
+    ]
+  },
+  {
+    "file": "vinay_bhat.docx",
+    "name": "Vinay Bhat",
+    "role": "DevOps Engineer",
+    "kind": "strong",
+    "suitable_for": [
+      "DevOps Engineer"
+    ]
+  },
+  {
+    "file": "chaitra_iyer.pdf",
+    "name": "Chaitra Iyer",
+    "role": "DevOps Engineer",
+    "kind": "strong",
+    "suitable_for": [
+      "DevOps Engineer"
+    ]
+  },
+  {
+    "file": "sowmya_gowda.docx",
+    "name": "Sowmya Gowda",
+    "role": "DevOps Engineer",
+    "kind": "strong",
+    "suitable_for": [
+      "DevOps Engineer"
+    ]
+  },
+  {
+    "file": "deepa_gowda.pdf",
+    "name": "Deepa Gowda",
+    "role": "DevOps Engineer",
+    "kind": "weak",
+    "suitable_for": []
+  },
+  {
+    "file": "megha_naik.docx",
+    "name": "Megha Naik",
+    "role": "DevOps Engineer",
+    "kind": "weak",
+    "suitable_for": []
+  },
+  {
+    "file": "rohit_reddy.pdf",
+    "name": "Rohit Reddy",
+    "role": "Java Backend Developer",
+    "kind": "strong",
+    "suitable_for": [
+      "Java Backend Developer"
+    ]
+  },
+  {
+    "file": "ashwin_gowda.docx",
+    "name": "Ashwin Gowda",
+    "role": "Java Backend Developer",
+    "kind": "strong",
+    "suitable_for": [
+      "Java Backend Developer"
+    ]
+  },
+  {
+    "file": "manoj_hegde.pdf",
+    "name": "Manoj Hegde",
+    "role": "Java Backend Developer",
+    "kind": "strong",
+    "suitable_for": [
+      "Java Backend Developer"
+    ]
+  },
+  {
+    "file": "karthik_rao.docx",
+    "name": "Karthik Rao",
+    "role": "Java Backend Developer",
+    "kind": "strong",
+    "suitable_for": [
+      "Java Backend Developer"
+    ]
+  },
+  {
+    "file": "girish_kulkarni.pdf",
+    "name": "Girish Kulkarni",
+    "role": "Java Backend Developer",
+    "kind": "weak",
+    "suitable_for": []
+  },
+  {
+    "file": "ashwin_naik.docx",
+    "name": "Ashwin Naik",
+    "role": "Java Backend Developer",
+    "kind": "weak",
+    "suitable_for": []
+  },
+  {
+    "file": "naveen_menon.pdf",
+    "name": "Naveen Menon",
+    "role": "Python Developer",
+    "kind": "strong",
+    "suitable_for": [
+      "Python Developer"
+    ]
+  },
+  {
+    "file": "bhavana_kulkarni.docx",
+    "name": "Bhavana Kulkarni",
+    "role": "Python Developer",
+    "kind": "strong",
+    "suitable_for": [
+      "Python Developer"
+    ]
+  },
+  {
+    "file": "karthik_patil.pdf",
+    "name": "Karthik Patil",
+    "role": "Python Developer",
+    "kind": "strong",
+    "suitable_for": [
+      "Python Developer"
+    ]
+  },
+  {
+    "file": "karthik_naik.docx",
+    "name": "Karthik Naik",
+    "role": "Python Developer",
+    "kind": "strong",
+    "suitable_for": [
+      "Python Developer"
+    ]
+  },
+  {
+    "file": "diya_iyer.pdf",
+    "name": "Diya Iyer",
+    "role": "Python Developer",
+    "kind": "weak",
+    "suitable_for": []
+  },
+  {
+    "file": "suresh_rao.docx",
+    "name": "Suresh Rao",
+    "role": "Python Developer",
+    "kind": "weak",
+    "suitable_for": []
+  },
+  {
+    "file": "vinay_reddy.pdf",
+    "name": "Vinay Reddy",
+    "role": "NLP Engineer",
+    "kind": "strong",
+    "suitable_for": [
+      "NLP Engineer",
+      "ML Engineer"
+    ]
+  },
+  {
+    "file": "bhavana_gowda.docx",
+    "name": "Bhavana Gowda",
+    "role": "NLP Engineer",
+    "kind": "strong",
+    "suitable_for": [
+      "NLP Engineer",
+      "ML Engineer"
+    ]
+  },
+  {
+    "file": "pranav_hegde.pdf",
+    "name": "Pranav Hegde",
+    "role": "NLP Engineer",
+    "kind": "strong",
+    "suitable_for": [
+      "NLP Engineer",
+      "ML Engineer"
+    ]
+  },
+  {
+    "file": "karthik_menon.docx",
+    "name": "Karthik Menon",
+    "role": "NLP Engineer",
+    "kind": "strong",
+    "suitable_for": [
+      "NLP Engineer",
+      "ML Engineer"
+    ]
+  },
+  {
+    "file": "manoj_bhat.pdf",
+    "name": "Manoj Bhat",
+    "role": "NLP Engineer",
+    "kind": "weak",
+    "suitable_for": []
+  },
+  {
+    "file": "ashwin_iyer.docx",
+    "name": "Ashwin Iyer",
+    "role": "NLP Engineer",
+    "kind": "weak",
+    "suitable_for": []
+  }
+]
